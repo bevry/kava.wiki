@@ -153,7 +153,7 @@ AssertionError: false == true
     at Timer.ontimeout (timers.js:94:19)
 ```
 
-## Writing your own Reporter
+### Writing your own reporter
 It is really easy to write your own reporter. Just follow [`src/lib/reporters/console.coffee`](https://github.com/bevry/joe/blob/master/src/lib/reporters/console.coffee) as an example :)
 
 
