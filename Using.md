@@ -1,4 +1,4 @@
-## Using with node
+## Using within node
 See [`src/test/joe.test.coffee`](https://github.com/bevry/joe/blob/master/src/test/joe.test.coffee) for the tests
 
 Note, if you want your node tests to run only inside node and not inside the browser, you can change the requires to:
@@ -9,7 +9,7 @@ Reporter = new require('joe/reporters/console')
 joe.reporters.push new Reporter()
 ```
 
-## Using in the web browser
+## Using within web browsers
 See [`test-web/index.html`](https://github.com/bevry/joe/blob/master/test-web/index.html) for the markup, and [`src/test/joe.test.coffee`](https://github.com/bevry/joe/blob/master/src/test/joe.test.coffee) for the tests.
 
 Note, if you want your browser tests to run only inside browsers and not inside the node, you can change the requires to:
