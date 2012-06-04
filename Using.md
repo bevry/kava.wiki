@@ -65,10 +65,8 @@ Without the completion callback in the first test, it would complete as soon as 
 
 The reason we created Joe, is that [Mocha](https://github.com/visionmedia/mocha) [does not support]((https://gist.github.com/2306572) such execution flow, and would often just exist early or not run at all under such conditions. This is why Joe is awesome.
 
-
-## Joe loves Chai
+### Joe loves Chai
 While completely independent of Joe, Joe works absolutely lovely with the [ChaiJS](http://chaijs.com/) project. Chai provides us with assertions in the form of assert, should, and expect. It runs within the browser, and within node. It makes life a lot more lovely.
-
 
 
 ## Reporters
