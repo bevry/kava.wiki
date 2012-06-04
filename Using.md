@@ -158,4 +158,4 @@ It is really easy to write your own reporter. Just follow [`src/lib/reporters/co
 
 
 ## Joe loves Chai
-While optional, Joe works absolutely lovely with [ChaiJS](http://chaijs.com/). Chai provides us with assertions in the form of assert, should, and expect. It runs within the browser, and within node. It makes life a lot more lovely.
+While completely independent of Joe, Joe works absolutely lovely with the [ChaiJS](http://chaijs.com/) project. Chai provides us with assertions in the form of assert, should, and expect. It runs within the browser, and within node. It makes life a lot more lovely.
