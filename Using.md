@@ -1,14 +1,3 @@
-## Using in the web browser
-See [`test-web/index.html`](https://github.com/bevry/joe/blob/master/test-web/index.html) for the markup, and [`src/test/joe.test.coffee`](https://github.com/bevry/joe/blob/master/src/test/joe.test.coffee) for the tests.
-
-Note, if you want your browser tests to run only inside browsers and not inside the node, you can change the requires to:
-``` coffeescript
-assert = @assert
-joe = @joe
-Reporter = @joe.ConsoleReporter
-joe.reporters.push new Reporter()
-```
-
 ## Using with node
 See [`src/test/joe.test.coffee`](https://github.com/bevry/joe/blob/master/src/test/joe.test.coffee) for the tests
 
@@ -17,6 +6,17 @@ Note, if you want your node tests to run only inside node and not inside the bro
 assert = require('assert')
 joe = require('joe/lib/joe')
 Reporter = new require('joe/reporters/console')
+joe.reporters.push new Reporter()
+```
+
+## Using in the web browser
+See [`test-web/index.html`](https://github.com/bevry/joe/blob/master/test-web/index.html) for the markup, and [`src/test/joe.test.coffee`](https://github.com/bevry/joe/blob/master/src/test/joe.test.coffee) for the tests.
+
+Note, if you want your browser tests to run only inside browsers and not inside the node, you can change the requires to:
+``` coffeescript
+assert = @assert
+joe = @joe
+Reporter = @joe.ConsoleReporter
 joe.reporters.push new Reporter()
 ```
 
