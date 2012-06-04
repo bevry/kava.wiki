@@ -155,3 +155,9 @@ AssertionError: false == true
 
 ## Writing your own Reporter
 It is really easy to write your own reporter. Just follow [`src/lib/reporters/console.coffee`](https://github.com/bevry/joe/blob/master/src/lib/reporters/console.coffee) as an example :)
+
+
+## Tips & Tricks
+
+### Using it with [Chai](http://chaijs.com/)
+Joe works lovely with [Chai](http://chaijs.com/). Chai provides us with assertions in the form of assert, should, and expect. It runs within the browser, and within node.
