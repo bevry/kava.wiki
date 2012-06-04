@@ -1,7 +1,7 @@
 ## Using within node
 See [`src/test/joe.test.coffee`](https://github.com/bevry/joe/blob/master/src/test/joe.test.coffee) for the tests
 
-Note, if you want your node tests to run only inside node and not inside the browser, you can change the requires to:
+Note, if you want your node tests to only run within node and not within web browsers, you can change the requires to:
 ``` coffeescript
 assert = require('assert')
 joe = require('joe/lib/joe')
@@ -12,7 +12,7 @@ joe.reporters.push new Reporter()
 ## Using within web browsers
 See [`test-web/index.html`](https://github.com/bevry/joe/blob/master/test-web/index.html) for the markup, and [`src/test/joe.test.coffee`](https://github.com/bevry/joe/blob/master/src/test/joe.test.coffee) for the tests.
 
-Note, if you want your browser tests to run only inside browsers and not inside the node, you can change the requires to:
+Note, if you want your web browser tests to only run within web browsers and not within node, you can change the requires to:
 ``` coffeescript
 assert = @assert
 joe = @joe
