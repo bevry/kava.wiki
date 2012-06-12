@@ -29,7 +29,7 @@ When you define a test, it is added to the queue of its parent Suite, and execut
 
 For instance, take the following example:
 ``` coffeescript
-suite 'our suite', (suite,test) ->
+joe.suite 'our suite', (suite,test) ->
 	test 'first test', (complete) ->
 		setTimeout(
 			->
