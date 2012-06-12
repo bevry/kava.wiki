@@ -4,7 +4,7 @@ See [`src/example/everything.test.coffee`](https://github.com/bevry/joe/blob/mas
 Note, if you want your node tests to only run within node and not within web browsers, you can change the requires to:
 ``` coffeescript
 assert = require('assert')
-joe = require('joe/lib/joe')
+joe = require('joe')
 ```
 
 ## Using within web browsers
