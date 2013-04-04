@@ -29,7 +29,7 @@ node my-tests.js --joe-reporter=blah
 2. Bundle the reporter with your tests
 
 	``` bash
-	browserify -r joe-reporter-console -e my-tests.js > my-tests-bundled.js 
+	browserify -r joe-reporter-blah -e my-tests.js > my-tests-bundled.js 
 	```
 
 3. Add the bundled file to your website
