@@ -1,5 +1,8 @@
 By default joe will use the [console reporter](https://github.com/bevry/joe-reporter-console), however we can use others as well.
 
+
+## Find a Custom Reporter
+
 [Available reporters can be found on the npm registry with the keyword `joe-reporter`](https://npmjs.org/browse/keyword/joe-reporter)
 
 
