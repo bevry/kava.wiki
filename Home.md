@@ -1,1 +1,1 @@
-[Click here.](https://github.com/bevry/joe/wiki/_pages)
+# [View Pages](https://github.com/bevry/joe/wiki/_pages)
