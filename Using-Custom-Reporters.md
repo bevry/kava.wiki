@@ -11,14 +11,14 @@ npm install --save joe-reporter-blah
 
 ## Using a Custom Reporter
 
-### CLI
+### Via the Command Line
 
 ``` bash
 node my-tests.js --joe-reporter=blah
 
 ```
 
-### [Browserify](http://browserify.org/)
+### Via [Browserify](http://browserify.org/)
 
 1. Add the following inside `my-tests.js`
 	
