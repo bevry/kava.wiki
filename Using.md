@@ -148,4 +148,4 @@ AssertionError: false == true
 ```
 
 ### Writing your own reporter
-It is really easy to write your own reporter. Just follow [`src/lib/reporters/console.coffee`](https://github.com/bevry/joe/blob/master/src/lib/reporters/console.coffee) as an example :)
+It is really easy to write your own reporter, just base yours off [one of the existing reporters](https://npmjs.org/browse/keyword/joe-reporter).
