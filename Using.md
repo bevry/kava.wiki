@@ -1,16 +1,3 @@
-## Using within node
-See [`src/example/everything.test.coffee`](https://github.com/bevry/joe/blob/master/src/example/everything.test.coffee) for the tests
-
-Note, if you want your node tests to only run within node and not within web browsers, you can change the requires to:
-``` coffeescript
-assert = require('assert')
-joe = require('joe')
-```
-
-## Using within web browsers
-We use [Browserify](http://browserify.org/) for working with web browsers. [Instructions for using Joe with Browserify here.](https://github.com/bevry/joe/wiki/Using-Custom-Reporters)
-
-
 ## Writing your tests
 
 ### Suites
