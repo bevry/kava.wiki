@@ -8,13 +8,8 @@ joe = require('joe')
 ```
 
 ## Using within web browsers
-See [`test-web/index.html`](https://github.com/bevry/joe/blob/master/test-web/index.html) for the markup, and [`src/example/everything.test.coffee`](https://github.com/bevry/joe/blob/master/src/example/everything.test.coffee) for the tests.
+We use [Browserify](http://browserify.org/) for working with web browsers. [Instructions for using Joe with Browserify here.](https://github.com/bevry/joe/wiki/Using-Custom-Reporters)
 
-Note, if you want your web browser tests to only run within web browsers and not within node, you can change the requires to:
-``` coffeescript
-assert = @assert
-joe = @joe
-```
 
 ## Writing your tests
 
