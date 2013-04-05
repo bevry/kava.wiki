@@ -48,4 +48,4 @@ While completely independent of Joe, Joe works absolutely lovely with the [Chai]
 
 
 ## Reporters
-You can also use custom reporters with Joe. [More info here.](https://npmjs.org/browse/keyword/joe-reporter).
+You can also use custom reporters with Joe. [More info here.](https://github.com/bevry/joe/wiki/Using-Custom-Reporters)
