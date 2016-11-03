@@ -1,42 +1,66 @@
-By default joe will use the [console reporter](https://github.com/bevry/joe-reporter-console), however we can use others as well.
+Reporters are how Joe reports the results of the tests to you. As people have different needs for reporters, you Joe allows you to easily swap them out, or even combine them.
 
+[Browse Reporters](https://npmjs.org/browse/keyword/joe-reporter).
 
-## Find a Custom Reporter
+## Install
 
-[Available reporters can be found on the npm registry with the keyword `joe-reporter`](https://npmjs.org/browse/keyword/joe-reporter)
+To install a reporter, you would run `npm install --save-dev joe-reporter-VALUE` where `VALUE` is the name of the reporter, like so:
 
-
-## Install a Custom Reporter
-
-``` bash
-npm install --save joe-reporter-blah
+``` shell
+npm install --save-dev joe-reporter-console
 ```
 
-## Using a Custom Reporter
+## Specify
 
-### Via the Command Line
+To specify to Joe which reporter you would like to use, or which reporters you would like to use, you can do any of the following:
 
-``` bash
-node my-tests.js --joe-reporter=blah
+### Command Line
 
+You can use the command line argument `--joe-reporter=VALUE` like so:
+
+``` shell
+node --joe-reporter=console my-tests.js
 ```
 
-### Via [Browserify](http://browserify.org/)
+### Environment Variable
 
-1. Add the following inside `my-tests.js`
+You can use the `JOE_REPORTER=VALUE` environment variable like so:
 
-	``` javascript
-	require('joe').setReporter('blah')
-	```
+``` shell
+export JOE_REPORTER=console
+node my-tests.js
+```
 
-2. Bundle the reporter with your tests
+You can also do this method via code using:
 
-	``` bash
-	browserify -r joe-reporter-blah -e my-tests.js > my-tests-bundled.js
-	```
+``` javascript
+process.env.JOE_REPORTER = 'console'
+const joe = require('joe')
+// continue as normal
+```
 
-3. Add the bundled file to your website
+### API
 
-	``` html
-	<script src="my-tests-bundled.js"></script>
-	```
+You can also specify which reporter you want to use directly in your code:
+
+``` javascript
+const joe = require('joe')
+const Reporter = require('joe-reporter-console')
+const reporter = new Reporter()
+require('joe').setReporter(reporter)
+// continue as normal
+```
+
+## Browsers
+
+If you want to use your chosen reporter in a web browser, here are the instructions for various browser bundlers.
+
+### [Browserify](http://browserify.org/)
+
+If you use the [API](#api) example earlier, browserify should work without any special configuraiton.
+
+In the instance that it does not, you can use the `-r joe-reporter-VALUE` argument with the Browserify command line tool, to indicate to Browserify that you would like to include the reporter with the  that reporter, like so:
+
+``` shell
+browserify -r joe-reporter-list -e ./test-input.js > ./bundled-test-output.js
+```
