@@ -19,7 +19,7 @@ To specify to Joe which reporter you would like to use, or which reporters you w
 You can use the command line argument `--joe-reporter=VALUE` like so:
 
 ``` shell
-node --joe-reporter=console my-tests.js
+node my-tests.js --joe-reporter=console
 ```
 
 ### Environment Variable
