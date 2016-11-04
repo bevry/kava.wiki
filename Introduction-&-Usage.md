@@ -41,7 +41,7 @@ node ./test.js
 However, that will fail as Joe doesn't know which reporter to use. We must let Joe know we want to use the console reporter by doing:
 
 ``` shell
-node --joe-reporter=console ./test.js
+node ./test.js --joe-reporter=console
 ```
 
 And now you will see the beautiful result of a working hello world test:
