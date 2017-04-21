@@ -65,7 +65,7 @@ TaskGroup gives us things like accurate error reporting, powerful flow handling,
 
 Joe gives us a nice testing API around these TaskGroup concepts and provides reporting focused on testing.
 
-Together, this allows Joe to be incredibly simply, yet incredibly resourceful and powerful.
+Together, this allows Joe to be incredibly simple, yet incredibly resourceful and powerful.
 
 So let's get started.
 
