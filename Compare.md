@@ -1,1 +1,1 @@
-Moved to https://gitbook.bevry.me/kava/comparison
+Moved to https://gitbook.bevry.me/kava/
