@@ -1,1 +1,1 @@
-Welcome to the joe wiki!
+Moved to https://gitbook.bevry.me/kava/
